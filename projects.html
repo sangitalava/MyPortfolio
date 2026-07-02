@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Projects - Sangeeta</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="outer-bg">
+      <div class="card-container">
+        <!-- NAV -->
+        <nav class="navbar">
+          <h2>&lt;/Sangeeta&gt;</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+          <!----<button class="talk-btn">Let's Talk</button>--->
+        </nav>
+
+        <!-- PROJECT SECTION -->
+        <div class="projects-page">
+          <h1 class="page-title">My Projects</h1>
+
+          <!-- TABS -->
+          <div class="tabs">
+            <button class="tab active" onclick="showProjects('web', this)">
+              HTML + CSS + JS
+            </button>
+            <button class="tab" onclick="showProjects('react', this)">
+              React
+            </button>
+            <button class="tab" onclick="showProjects('playwright', this)">
+              Playwright
+            </button>
+          </div>
+
+          <!-- PROJECT GRID -->
+
+          <!-- WEB -->
+          <div class="project-grid active" id="web">
+            <div class="project-card">
+              <img src="images/Shopping-App.png" />
+              <h3>Shopping Site</h3>
+              <p>Responsive portfolio using HTML, CSS & JS.</p>
+              <a href="#">GitHub</a>
+            </div>
+
+            <div class="project-card">
+              <img src="images/Birthday.png" />
+              <h3>Birthday Wish</h3>
+              <p>
+                A new way to wish b'day with candels, ballons, cake and message
+                with lit up light and music.
+              </p>
+              <a href="#">GitHub</a>
+            </div>
+
+            <div class="project-card">
+              <img src="images/rock.png" />
+              <h3>Rock-paper-scisror</h3>
+              <p>Number guessing game with logic handling.</p>
+              <a href="#">GitHub</a>
+            </div>
+            
+<div class="project-card">
+              <img src="images/tictactoe.png" />
+              <h3>Tic-tac-toe</h3>
+              <p>Play the tic-tac-toe with your buddy</p>
+              <a href="https://sangitalava.github.io/tic-tac-toe/">GitHub</a>
+            </div>
+            
+          </div>
+
+          <!-- REACT -->
+          <div class="project-grid" id="react">
+            <div class="project-card">
+              <img src="images/MemoryGame.png" />
+              <h3>Memory Game</h3>
+              <p>React-based memory card game.</p>
+              <a href="https://memory-game-theta-fawn.vercel.app/">GitHub</a>
+            </div>
+          </div>
+
+          <!-- PLAYWRIGHT -->
+          <div class="project-grid" id="playwright">
+            <div class="project-card">
+              <img src="images/pw1.jpg" />
+              <h3>Automation Framework</h3>
+              <p>Playwright framework with POM + API testing.</p>
+              <a href="#">GitHub</a>
+            </div>
+
+            <div class="project-card">
+              <img src="images/pw2.jpg" />
+              <h3>Login Automation</h3>
+              <p>Reusable login with storage state.</p>
+              <a href="#">GitHub</a>
+            </div>
+            <div class="project-card">
+              <img src="images/pw2.jpg" />
+              <h3>Automation</h3>
+              <p>Reusable login with storage state.</p>
+              <a href="https://github.com/sangitalava/tic-tac-toe">GitHub</a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js" defer></script>
+    <div class="custom-cursor"></div>
+  </body>
+</html>
